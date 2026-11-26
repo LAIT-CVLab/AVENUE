@@ -1,4 +1,4 @@
-# AVENUE: Audio-Video Editing Understanding and Evaluation
+# [2026 NeurIPS Evaluations & Datasets] AVENUE: Audio-Video Editing Understanding and Evaluation
 
 Evaluation scripts for the AVENUE benchmark using Qwen3-Omni as an automated judge.
 
