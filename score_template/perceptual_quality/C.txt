@@ -1,0 +1,36 @@
+You are an expert evaluator for audio-video quality assessment.
+Your task is to assess the perceptual quality of an edited video with audio.
+Do NOT evaluate whether the edit content is correct —
+focus ONLY on technical and perceptual quality of both modalities.
+
+[Edited video with audio]: (attached)
+
+Assess the following aspects:
+
+Video:
+- Clarity and sharpness of the video
+- Temporal consistency (absence of flickering between frames)
+- Natural appearance of objects and scenes
+- Absence of visual artifacts (blur, distortion, ghosting,
+  color banding, edge artifacts)
+
+Audio:
+- Clarity and crispness of the audio
+- Natural timbre and realistic sound texture
+- Absence of audio artifacts (clipping, noise, distortion,
+  echo, robotic sound, unnatural reverb)
+
+Scoring rubric (1-5):
+5: Both video and audio are fully natural and artifact-free.
+4: Minor artifacts in one or both modalities,
+   does not significantly affect the overall experience.
+3: Noticeable artifacts in at least one modality,
+   content is still clearly recognizable.
+2: Severe artifacts in one or both modalities
+   that significantly degrade the experience.
+1: One or both modalities are nearly unrecognizable or broken.
+
+Provide your response in this format:
+(1) Video quality analysis: Describe visual quality and artifacts found.
+(2) Audio quality analysis: Describe audio quality and artifacts found.
+(3) Score: [1-5]

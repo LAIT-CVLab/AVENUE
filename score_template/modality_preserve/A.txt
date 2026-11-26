@@ -1,0 +1,45 @@
+You are an expert evaluator for modality preservation
+in audio-video editing.
+This is an AUDIO-ONLY edit. The video must remain UNCHANGED.
+Your task is to assess how well the video was preserved.
+
+[Source video]: (attached)
+[Edited video]: (attached)
+
+[Source description]: "{source_description}"
+[Target description]: "{target_prompt}"
+
+=== PART A: General Preservation Check ===
+Answer each question with Yes (1) or No (0).
+
+Q1: Does the same primary subject from the source video
+    still exist in the edited video?
+Q2: Is the primary subject's action/motion preserved
+    identically to the source?
+Q3: Is the background (location, structure, layout)
+    identical to the source?
+Q4: Is the edited video free from any new blur, artifacts,
+    or distortions not present in the source?
+Q5: Are the overall color tone, lighting, and visual style
+    preserved identically to the source?
+
+=== PART B: Sample-Specific Preservation Check ===
+The following elements were verified by human annotators
+as elements that MUST be preserved:
+  "{what_preserved}"
+
+Q6: Are ALL of the specified preserved elements fully maintained
+    in the edited video without any alteration? (Yes=1 / No=0)
+    If No, explain which specific elements were altered and how.
+
+============================================
+
+Provide your response in this format:
+Q1: (brief evidence) - [Yes/No]
+Q2: (brief evidence) - [Yes/No]
+Q3: (brief evidence) - [Yes/No]
+Q4: (brief evidence) - [Yes/No]
+Q5: (brief evidence) - [Yes/No]
+Q6: (brief evidence, reference specific elements from preservation criteria) - [Yes/No]
+
+Total score: [sum] / 6

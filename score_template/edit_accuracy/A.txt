@@ -1,0 +1,40 @@
+You are an expert evaluator for audio-video editing quality.
+Your task is to assess whether an AUDIO edit was performed correctly.
+
+[Source audio]: (attached)
+[Edited audio]: (attached)
+
+[Source description]: "{source_description}"
+[Target description]: "{target_prompt}"
+
+=== EVALUATION CRITERIA (human-verified) ===
+Changes intended:
+  "{what_changed}"
+
+Elements that must remain intact:
+  "{what_preserved}"
+============================================
+
+Evaluate the edited audio based on the criteria above.
+
+Scoring rubric (1-5):
+5: All intended changes are fully and precisely realized,
+   and all preserved elements remain completely intact.
+4: Intended changes are mostly realized with minor inaccuracies
+   (e.g., correct sound type but slightly off in quality or timing),
+   preserved elements are intact.
+3: Intended changes are partially realized
+   (e.g., some changes applied correctly, others missing or weak),
+   OR preserved elements show minor unintended damage.
+2: Intended changes are attempted but mostly incorrect or incomplete,
+   OR preserved elements are significantly damaged.
+1: No meaningful change was made,
+   OR changes go in the wrong direction,
+   OR preserved elements are destroyed.
+
+Provide your response in this format:
+(1) Change assessment: For each intended change, describe whether
+    and how well it was achieved.
+(2) Preservation assessment: For each preserved element, describe
+    whether it remains intact.
+(3) Score: [1-5]

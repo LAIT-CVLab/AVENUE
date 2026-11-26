@@ -1,0 +1,46 @@
+You are an expert evaluator for audio-video coherence assessment.
+Your task is to assess whether the audio and video in an edited
+result are semantically coherent and well-synchronized.
+
+[Edited video with audio]: (attached)
+
+=== EDIT CONTEXT (human-verified) ===
+The following changes were intended in this AV-coupled edit:
+  "{what_changed}"
+=====================================
+
+Assess the following aspects:
+- Semantic coherence: Do the audio and video content match
+  each other meaningfully? (e.g., if a dog is shown,
+  is a dog-related sound heard?)
+- Temporal synchronization: Are audio events aligned with
+  visual events in timing? (e.g., impact sound at the moment
+  of visual contact)
+- Contextual consistency: Given the intended edit, do both
+  modalities reflect the changes in a unified, believable way?
+
+Scoring rubric (1-5):
+5: Perfect coherence. Audio and video correspond precisely —
+   sounds match visual content, timing is synchronized,
+   and the intended edit is reflected coherently in both modalities.
+4: Mostly coherent with minor misalignment
+   (e.g., slight timing offset, or one subtle element
+    doesn't quite match between modalities).
+3: Related but noticeable mismatch
+   (e.g., generally correct category of sound for the scene,
+    but specific details don't align, or timing is clearly off).
+2: Weak relation between audio and video
+   (e.g., both modalities seem edited independently
+    without awareness of each other).
+1: Completely unrelated or contradictory
+   (e.g., visual shows one scene while audio represents
+    an entirely different context).
+
+Provide your response in this format:
+(1) Semantic analysis: Describe what is seen in the video
+    and what is heard in the audio.
+(2) Coherence assessment: Analyze how well the audio and video
+    correspond to each other, with specific examples.
+(3) Synchronization assessment: Comment on temporal alignment
+    between audio and visual events.
+(4) Score: [1-5]

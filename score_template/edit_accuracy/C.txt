@@ -1,0 +1,42 @@
+You are an expert evaluator for audio-video editing quality.
+Your task is to assess whether an AUDIO-VIDEO coupled edit
+was performed correctly.
+
+[Source video with audio]: (attached)
+[Edited video with audio]: (attached)
+
+[Source description]: "{source_description}"
+[Target description]: "{target_prompt}"
+
+=== EVALUATION CRITERIA (human-verified) ===
+Changes intended:
+  "{what_changed}"
+
+Elements that must remain intact:
+  "{what_preserved}"
+============================================
+
+Evaluate BOTH the edited video and audio based on the criteria above.
+
+Scoring rubric (1-5):
+5: All intended changes (both audio and video) are fully and
+   precisely realized, preserved elements remain completely intact.
+4: Intended changes are mostly realized in both modalities with
+   minor inaccuracies, preserved elements are intact.
+3: Intended changes are partially realized
+   (e.g., one modality edited well but the other incomplete),
+   OR preserved elements show minor unintended damage.
+2: Intended changes are attempted but mostly incorrect in one or
+   both modalities, OR preserved elements are significantly damaged.
+1: No meaningful change was made in either modality,
+   OR changes go in the wrong direction,
+   OR preserved elements are destroyed.
+
+Provide your response in this format:
+(1) Video change assessment: Describe whether intended visual
+    changes were achieved.
+(2) Audio change assessment: Describe whether intended audio
+    changes were achieved.
+(3) Preservation assessment: For each preserved element, describe
+    whether it remains intact.
+(4) Score: [1-5]
